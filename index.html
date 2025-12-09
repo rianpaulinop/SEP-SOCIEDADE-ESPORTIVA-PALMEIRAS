@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.E. Palmeiras | O Maior Campeão do Brasil</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">SEP</div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active" data-target="home">Home</a></li>
+            <li><a href="#" class="nav-item" data-target="history">História</a></li>
+            <li><a href="#" class="nav-item" data-target="trophies">Sala de Troféus</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="section active-section">
+        <div class="hero-content">
+            <h1 class="glitch-text" data-text="SOCIEDADE ESPORTIVA PALMEIRAS">SOCIEDADE ESPORTIVA<br>PALMEIRAS</h1>
+            <p class="subtitle">O Maior Campeão do Brasil</p>
+            <button class="cta-btn" onclick="navigateTo('trophies')">VER CONQUISTAS</button>
+        </div>
+        <div class="background-overlay"></div>
+    </section>
+
+    <section id="history" class="section">
+        <div class="container">
+            <h2 class="section-title">Nossa Jornada</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="year">1914</div>
+                    <div class="content">
+                        <h3>O Sonho Italiano</h3>
+                        <p>Nasce o <strong>Palestra Itália</strong>. Fundado por imigrantes italianos, o clube surge com o propósito de representar a colônia e rapidamente se torna uma potência no futebol paulista.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="year">1942</div>
+                    <div class="content">
+                        <h3>A Arrancada Heroica</h3>
+                        <p>Em meio à 2ª Guerra Mundial, o clube é forçado a mudar de nome. Entra em campo segurando a bandeira do Brasil. Vence o São Paulo e conquista o título. "Morreu líder, nasceu campeão". Nascia a <strong>Sociedade Esportiva Palmeiras</strong>.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="year">1960-70</div>
+                    <div class="content">
+                        <h3>A Academia de Futebol</h3>
+                        <p>Liderados por Ademir da Guia, o Divino. O único time capaz de parar o Santos de Pelé. O Palmeiras encantava o Brasil com um futebol técnico, refinado e vencedor, ganhando a alcunha de "Academia".</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="year">Atual</div>
+                    <div class="content">
+                        <h3>A Terceira Academia</h3>
+                        <p>A era moderna, marcada pelo Allianz Parque, a gestão profissional e o domínio continental com múltiplos títulos da Libertadores e Brasileiros.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trophies" class="section">
+        <div class="container">
+            <h2 class="section-title">Galeria de Glórias</h2>
+            <div class="filters">
+                <span class="filter-txt">Clique nos cards para detalhes</span>
+            </div>
+            <div class="trophy-grid" id="trophy-grid"></div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title" class="neon-text">Título</h2>
+            <h3 id="modal-year" class="gold-text">Ano</h3>
+            <p id="modal-desc">Descrição da conquista.</p>
+            <div class="modal-footer">Avanti Palestra</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
